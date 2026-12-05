@@ -1,0 +1,13 @@
+{
+  "name": "morrowbrae-proto",
+  "version": "0.1.0",
+  "author": "Morrowbrae project",
+  "description": "Prototype: one renamed map tooltip, original banner text, Floo announcer silenced, two-player check",
+  "private": true,
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": ["ui/**"],
+    "errorBehavior": "stop"
+  }
+}

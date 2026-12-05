@@ -1,0 +1,13 @@
+node_modules/
+resources/*/data/
+logs/
+*.log
+# Never commit game or ArcaneMP files
+*.pak
+*.utoc
+*.ucas
+*.bnk
+*.wem
+*.uasset
+*.uexp
+ArcaneMP-*/
