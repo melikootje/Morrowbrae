@@ -1,0 +1,13 @@
+{
+  "name": "morrowbrae-rp",
+  "version": "0.1.0",
+  "author": "Morrowbrae project",
+  "description": "Text-first roleplay: local speech, emotes, OOC, profiles, pronouns, reports; voice muted by default",
+  "private": true,
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [],
+    "errorBehavior": "stop"
+  }
+}

@@ -13,7 +13,9 @@ own code and text: never commit game files, extracted assets, audio or the Arcan
 | --- | --- |
 | `resources/morrowbrae-proto/` | Prototype ArcaneMP resource (server + client + web-view banner) |
 | `resources/morrowbrae-proto/server/glossary.js` | The canonical Morrowbrae glossary and prototype content |
-| `tools/simulate.js` | Offline smoke test of our own logic against fake ArcaneMP globals |
+| `resources/morrowbrae-rp/` | Text-first roleplay: local speech, emotes, OOC, profiles, pronouns, reports; voice muted |
+| `tools/simulate.js`, `tools/simulate-rp.js` | Offline tests of our own logic against fake ArcaneMP globals |
+| `docs/linux-testing.md` | Running the server natively and the client through Proton on Linux |
 | `TESTING.md` | How to run the prototype with two players and what counts as a pass |
 
 The planning brief (inventory, glossary, inclusion design, architecture, milestones, rights checklist)
@@ -24,7 +26,7 @@ lives in the shared Morrowbrae doc.
 ```sh
 npm install
 npm run check          # type-checks both halves against @hogwartsmp/types 1.16.4
-node tools/simulate.js # offline two-client simulation
+npm test               # offline simulations
 ```
 
 Match `@hogwartsmp/types` to the ArcaneMP release your server runs.

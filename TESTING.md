@@ -22,8 +22,9 @@ to `data/icons-*.json` (`/mb-dump`). Those files start the real inventory.
 ## Setup
 
 1. Follow ArcaneMP's local server guide and get two clients from the same release connected first
-   (milestone M0). Players need Windows; Linux or Steam Deck is untested.
-2. Copy `resources/morrowbrae-proto/` into the server's `resources/` folder.
+   (milestone M0). On Linux, follow `docs/linux-testing.md`: the server runs natively and the
+   client runs through Proton.
+2. Copy `resources/morrowbrae-proto/` (and `resources/morrowbrae-rp/` for text roleplay) into the server's `resources/` folder.
 3. Leave `mod.curseforge.mods` in `server.json` as `[]`. The prototype needs no client mods.
 4. Restart the server. The log should show
    `glossary 0.1.0; dialogue policy applied: true {... "floo":false}`.
@@ -53,3 +54,14 @@ to `data/icons-*.json` (`/mb-dump`). Those files start the real inventory.
 - **`require` fails on the server:** move `glossary.js` contents into the top of `server/main.js`.
 
 Record results (date, ArcaneMP release, pass or fail, notes) in the brief's milestone table.
+
+## Text roleplay checks (morrowbrae-rp)
+
+| # | Do | Expect |
+| --- | --- | --- |
+| 7 | Both hold push-to-talk (V) and speak | Nobody hears voice |
+| 8 | A types `/name` and `/pronouns`, then `/showpronouns on` | A's nametag shows the name and pronouns for B |
+| 9 | A types a line standing next to B | B sees `A says, "..."` in chat and a bubble over A |
+| 10 | B walks about 20 m away; A types again | B no longer receives it; `/s` still reaches B |
+| 11 | B opens the chat box near A | A sees "..." over B until B sends or closes it |
+| 12 | A types `/me tuck{s} {their} wand away` | Text uses A's own pronouns |

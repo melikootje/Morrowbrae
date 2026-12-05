@@ -3,7 +3,8 @@
   "private": true,
   "description": "Morrowbrae: an original-setting ArcaneMP server for Hogwarts Legacy (unofficial fan project)",
   "scripts": {
-    "check": "tsc -p resources/morrowbrae-proto/server/jsconfig.json && tsc -p resources/morrowbrae-proto/client/jsconfig.json"
+    "check": "for r in morrowbrae-proto morrowbrae-rp; do tsc -p resources/$r/server/jsconfig.json && tsc -p resources/$r/client/jsconfig.json || exit 1; done",
+    "test": "node tools/simulate.js && node tools/simulate-rp.js"
   },
   "devDependencies": {
     "@hogwartsmp/types": "1.16.4",
